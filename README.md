@@ -41,3 +41,7 @@ eaton-palisades-fire-analysis
 │--  eji-eaton-palisades-fires.ipynb
 │--  .gitignore
 ```
+
+## Authors and Contributors
+Author: [Rachel Miller](https://github.com/RachelMGitH)
+Contributor: [Carmen Galaz García](https://github.com/carmengg)
