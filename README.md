@@ -25,6 +25,8 @@ This dataset contains fire perimeters for the Eaton and Palisades fires, sourced
 The Environmental Justice Index measures the cumulative impacts of environmental burden on human health and health equity. EJI data from 2024 for California was downloaded from the [Centers for Disease Control and Prevention (CDC) and the Agency for Toxic Substances and Disease Registry (ATSDR)](https://www.atsdr.cdc.gov/place-health/php/eji/eji-data-download.html) in the geodatabase data format. 
 
 ### References
+Galaz García, C. (2025). EDS 220: Working with Environmental Datasets [Course website](https://meds-eds-220.github.io/MEDS-eds-220-course/). Master of Environmental Data Science, Bren School of Environmental Science & Management, University of California, Santa Barbara. https://meds-eds-220.github.io/MEDS-eds-220-course/
+
 Center, E. R. O. a. S. (2013). LANDSAT 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2 [Dataset]. In USGS DOI Tool Production Environment. https://doi.org/10.5066/p9ogbgm6 
 
 Palisades and Eaton dissolved fire perimeters (2025). (n.d.). https://egis-lacounty.hub.arcgis.com/maps/ad51845ea5fb4eb483bc2a7c38b2370c/about
